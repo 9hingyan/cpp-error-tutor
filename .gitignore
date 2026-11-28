@@ -1,0 +1,24 @@
+# 编译产物 / 可执行文件
+*.exe
+*.dll
+*.zip
+分发包/
+build/
+dist/
+*.spec
+
+# 本地配置与日志（可能含个人路径或环境变量信息）
+*.log
+vs_tutor_config.json
+result.json
+float_state.json
+__pycache__/
+*.pyc
+
+# IDE / 系统
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
